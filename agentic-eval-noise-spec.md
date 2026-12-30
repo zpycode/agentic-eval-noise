@@ -1,5 +1,5 @@
 # Title
-Variance and noise in agentic runs
+Variance and noise during evaluation of agentic runs
 
 ## Overview
 This document outlines the design of a protocol built on top of Harbor evaluations for analyzing agentic AI systems. It focuses on quantifying the variance and noise in agent behavior across repeated runs in a single environment, and it describes the statistical methods needed to detect how much noise affects evaluation results.
